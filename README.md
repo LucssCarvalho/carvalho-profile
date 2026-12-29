@@ -1,7 +1,8 @@
-# Lucas Carvalho
+# OakCompany
 
-Site pessoal de Lucas Carvalho, Senior Software Engineer. Página única em HTML e CSS, sem dependências de build.
+Portfólio de jogos e apps de Lucas Carvalho, publicado em carvalholucas.com.br. HTML estático, sem dependências de build.
 
-- `index.html`: a página
-- `assets/`: foto, logos das empresas e ícones de contato
-- `colorful-tower/privacidade/` e `colorful-tower/termos/`: Política de Privacidade e Termos de Uso do jogo Colorful Tower (pt/en/es). Fora da navegação do site, acessadas só pelo link.
+- `index.html`: página inicial
+- `wolven-ward.html`, `colorful-tower.html`, `papo-de-arara.html`, `numbertwo.html`: uma página por projeto
+- `assets/`: imagens e logos
+- `colorful-tower/privacidade/` e `colorful-tower/termos/`: Política de Privacidade e Termos de Uso do jogo Colorful Tower (pt/en/es). Acessadas só pelo link.

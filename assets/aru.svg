@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480"><defs><clipPath id="aru-wing">
+<path d="M112 235 Q60 310 90 405 Q135 398 148 320 Q152 262 112 235 Z"></path>
+</clipPath></defs>
+<path d="M215 380 Q250 440 262 472 Q222 452 205 400 Z" fill="#2563B8"></path>
+<path d="M200 385 Q215 450 205 478 Q178 450 180 395 Z" fill="#F2B705"></path>
+<path d="M185 380 Q165 440 140 470 Q132 430 160 385 Z" fill="#B82418"></path>
+<rect x="60" y="428" width="280" height="22" rx="11" fill="#8A5A3C"></rect>
+<circle cx="300" cy="439" r="5" fill="#6E452C"></circle>
+<ellipse cx="200" cy="290" rx="100" ry="130" fill="#D93A2B"></ellipse>
+<ellipse cx="200" cy="315" rx="62" ry="88" fill="#EE6B52"></ellipse>
+<ellipse cx="172" cy="428" rx="18" ry="9" fill="#6B5B4E"></ellipse>
+<ellipse cx="228" cy="428" rx="18" ry="9" fill="#6B5B4E"></ellipse>
+<g clip-path="url(#aru-wing)">
+<rect x="40" y="200" width="140" height="220" fill="#B82418"></rect>
+<rect x="40" y="318" width="140" height="40" fill="#F2B705"></rect>
+<rect x="40" y="356" width="140" height="64" fill="#2563B8"></rect>
+</g>
+<g transform="translate(400 0) scale(-1 1)">
+<g clip-path="url(#aru-wing)">
+<rect x="40" y="200" width="140" height="220" fill="#B82418"></rect>
+<rect x="40" y="318" width="140" height="40" fill="#F2B705"></rect>
+<rect x="40" y="356" width="140" height="64" fill="#2563B8"></rect>
+</g>
+</g>
+<circle cx="200" cy="160" r="90" fill="#D93A2B"></circle>
+<path d="M118 112 Q120 38 200 34 Q280 38 282 112 Z" fill="#1F8A8A"></path>
+<circle cx="200" cy="35" r="7" fill="#166B6B"></circle>
+<path d="M104 112 Q200 98 296 112 Q290 134 200 130 Q110 134 104 112 Z" fill="#166B6B"></path>
+
+
+<ellipse cx="158" cy="172" rx="38" ry="36" fill="#FFF4E6"></ellipse>
+<ellipse cx="242" cy="172" rx="38" ry="36" fill="#FFF4E6"></ellipse>
+<circle cx="162" cy="174" r="15" fill="#2B1B17"></circle>
+<circle cx="238" cy="174" r="15" fill="#2B1B17"></circle>
+<circle cx="167" cy="168" r="5" fill="#FFFFFF"></circle>
+<circle cx="243" cy="168" r="5" fill="#FFFFFF"></circle>
+<ellipse cx="130" cy="208" rx="13" ry="8" fill="#FF9C86" opacity="0.7"></ellipse>
+<ellipse cx="270" cy="208" rx="13" ry="8" fill="#FF9C86" opacity="0.7"></ellipse>
+<path d="M170 192 Q200 176 230 192 Q236 232 206 254 Q198 258 194 250 Q164 230 170 192 Z" fill="#F4EBD9"></path>
+<circle cx="192" cy="206" r="2.5" fill="#CDBFA6"></circle>
+<circle cx="208" cy="206" r="2.5" fill="#CDBFA6"></circle>
+<path d="M184 232 Q200 244 216 232" fill="none" stroke="#6B5B4E" stroke-width="3" stroke-linecap="round"></path>
+</svg>
