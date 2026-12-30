@@ -81,3 +81,7 @@ nav > a:hover { color: var(--acorn); }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   header.wrap, body::before { background: rgba(15, 23, 48, 0.97); }
 }
+
+/* links legais no rodapé da faixa de contato */
+.hello footer a { color: inherit; font-weight: 700; text-underline-offset: 3px; }
+.hello footer a:hover { color: #fff; }

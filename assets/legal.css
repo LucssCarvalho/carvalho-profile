@@ -1,0 +1,28 @@
+/* legal.css: páginas de privacidade e termos de cada app. Carrega depois de night.css. */
+article[data-l], span[data-l] { display: none; }
+html[data-lang="pt"] article[data-l="pt"], html[data-lang="en"] article[data-l="en"], html[data-lang="es"] article[data-l="es"] { display: block; }
+html[data-lang="pt"] span[data-l="pt"], html[data-lang="en"] span[data-l="en"], html[data-lang="es"] span[data-l="es"] { display: inline; }
+
+.legal { padding-block: 36px 24px; }
+.legal article { max-width: 780px; }
+.legal .kicker { margin: 0; font: 700 14px/1.2 Nunito, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--acorn); }
+.legal h1 { font-size: clamp(34px, 6vw, 54px); margin: 8px 0 10px; color: var(--on-night); }
+.legal .date { margin: 0 0 24px; color: var(--on-night-soft); font-size: 15px; }
+
+.legal .doc { background: var(--paper); color: var(--ink); border-radius: 24px; padding: clamp(22px, 4vw, 40px);
+  box-shadow: var(--shadow-m); border: 1px solid rgba(255, 255, 255, .12); }
+.legal .doc .lead { font-size: 18px; margin-top: 0; }
+.legal .doc h2 { font-size: 22px; margin: 30px 0 8px; color: var(--ink); }
+.legal .doc h2:first-of-type { margin-top: 26px; }
+.legal .doc p, .legal .doc li { color: var(--ink); }
+.legal .doc p { margin: 0 0 12px; }
+.legal .doc ul { margin: 0 0 12px; padding-left: 22px; }
+.legal .doc li { margin-bottom: 6px; }
+.legal .doc a { color: #1F6B42; font-weight: 700; text-underline-offset: 3px; }
+.legal .doc a:hover { color: var(--ink); }
+.legal .doc code { background: #EEF3FA; border-radius: 6px; padding: 1px 6px; font-size: .92em; word-break: break-all; }
+.legal .seealso { margin: 22px 4px 0; color: var(--on-night-soft); }
+.legal .seealso a { color: var(--on-night); font-weight: 700; text-underline-offset: 3px; }
+.legal .seealso a:hover { color: var(--acorn); }
+.legalfoot { padding-block: 10px 40px; color: var(--on-night-soft); }
+@media (max-width: 560px) { nav > a { font-size: 15px; } }

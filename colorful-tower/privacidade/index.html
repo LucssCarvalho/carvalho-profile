@@ -1,61 +1,124 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="description" content="Política de Privacidade do jogo Colorful Tower para Android.">
 <title>Colorful Tower · Política de Privacidade</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;600&family=JetBrains+Mono&display=swap">
+<meta name="description" content="Política de Privacidade do Colorful Tower.">
+<meta name="claude:search" content="Política de Privacidade do Colorful Tower. Documento legal do app, publicado no site da OakCompany.">
+<link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap">
 <style>
-/* Página fora da navegação do site: acessada só pelo link (loja do Colorful Tower). */
-:root { color-scheme: light; --bg:#EEF1F2; --surface:#FFFFFF; --ink:#15222C; --muted:#53636E; --line:#D2D9DD; --accent:#0B6E7F; }
-* { box-sizing: border-box; }
-body { margin: 0; padding: 20px 16px 56px; background: var(--bg); color: var(--ink); font: 16px/1.6 'Instrument Sans', 'Segoe UI', system-ui, sans-serif; }
-main { max-width: 720px; margin-inline: auto; }
-a { color: var(--accent); text-underline-offset: 3px; }
-a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 24px; margin-bottom: 48px; font-family: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; font-size: .8rem; letter-spacing: .04em; }
-.top .name { text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
-.lang { display: inline-flex; gap: 4px; }
-.lang button { font: inherit; text-transform: lowercase; color: var(--ink); line-height: 1; background: transparent; border: 1px solid transparent; border-radius: 999px; padding: 4px 10px; cursor: pointer; }
-.lang button:hover { border-color: var(--accent); }
-.lang button[aria-pressed="true"] { border-color: var(--ink); }
-.kicker { margin: 0 0 8px; font-family: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
-h1 { margin: 0 0 8px; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif; font-size: clamp(2rem, 7vw, 2.8rem); line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
-.date { margin: 0 0 32px; color: var(--muted); font-size: .9rem; }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 28px clamp(20px, 5vw, 36px); }
-h2 { margin: 28px 0 6px; font-family: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif; font-size: 1.15rem; line-height: 1.25; }
-h2:first-child { margin-top: 0; }
-p, ul { margin: 0 0 12px; }
-ul { padding-left: 20px; }
-.lead { font-size: 1.05rem; }
-.foot { margin-top: 24px; font-size: .9rem; color: var(--muted); }
-/* Sem JavaScript, os três idiomas aparecem em sequência. */
-.js [data-l] { display: none; }
-.js[data-lang="pt"] [data-l="pt"], .js[data-lang="en"] [data-l="en"], .js[data-lang="es"] [data-l="es"] { display: block; }
-.nojs-sep { margin-top: 48px; }
-.js .nojs-sep { margin-top: 0; }
-</style>
-</head>
-<body>
-<main>
-  <div class="top">
-    <span class="name">Colorful Tower · Lucas Carvalho</span>
-    <div class="lang" role="group" aria-label="Idioma / Language / Idioma">
-      <button type="button" data-lang="pt" aria-pressed="true" aria-label="Português" title="Português">pt</button>
-      <button type="button" data-lang="en" aria-pressed="false" aria-label="English" title="English">en</button>
-      <button type="button" data-lang="es" aria-pressed="false" aria-label="Español" title="Español">es</button>
-    </div>
-  </div>
+:root{--sky:#E6F4FB;--paper:#fff;--ink:#1F2A44;--soft:#4E5A76;--leaf:#2F8A58;--acorn:#F4A63A;--berry:#E5606E}
+*{box-sizing:border-box}html{color-scheme:light}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.hop{animation:hop .5s}.item:hover .pix{animation:hop .5s}}
+@keyframes hop{40%{transform:translateY(-12px)}}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.5vw,46px)}h3{font-size:24px}p{margin:8px 0 0}img{max-width:100%;display:block}
+a{color:inherit}:focus-visible{outline:3px solid var(--berry);outline-offset:3px}[hidden]{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left)) max(20px,env(safe-area-inset-right))}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-block:18px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:8px;font:600 24px Fredoka,sans-serif;background:none;border:0;color:inherit;cursor:pointer;padding:0;min-height:44px}
+.acorn{width:34px;height:34px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;font-weight:700}
+nav>a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}nav>a:hover{color:var(--leaf)}
+button{font:700 15px Nunito,sans-serif;cursor:pointer}
+.pill{display:flex;gap:2px;background:var(--paper);border-radius:99px;padding:3px}
+.pill button{border:0;background:none;color:var(--ink);border-radius:99px;min-height:40px;min-width:44px;padding:0 14px}
+.pill button[aria-pressed=true]{background:var(--ink);color:#fff}
+.hero{padding-block:32px 28px}
+h1{font-size:clamp(42px,7.4vw,82px);max-width:17ch}
+.lead{font-size:20px;color:var(--soft);max-width:52ch;margin-top:16px}
+.work{padding-block:24px 48px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}
+.feature{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(20px,4vw,36px);margin-bottom:24px}
+.feature h3{font-size:clamp(34px,5vw,52px)}.feature p{color:#DCE2F5;max-width:58ch}
+.shots{display:grid;grid-template-columns:2fr 1.5fr;gap:12px;margin-top:24px}
+.shots img{width:100%;height:100%;object-fit:cover;border-radius:14px;aspect-ratio:16/9}
+@media(max-width:640px){.shots{grid-template-columns:1fr}}
+.ct{background:#322257;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:center}
+.ct-title{display:flex;align-items:center;gap:14px}.ct-title img{border-radius:18px}.ct h3{font-size:clamp(30px,3.6vw,42px)}
+.play{display:inline-flex;align-items:center;min-height:48px;margin-top:20px;padding:0 24px;border-radius:99px;background:var(--acorn);color:var(--ink);font-weight:700;text-decoration:none}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.phones img{border-radius:14px;width:100%;height:auto}
+@media(max-width:800px){.ct{grid-template-columns:1fr}}
+.art img{width:88px;height:88px}
+.aru{background:#DFF3EA;color:#123B3A;border:3px solid #123B3A;display:flex;align-items:center;gap:36px;margin-top:0}
+.aru img{flex:none;width:200px;height:auto}.aru p{color:#123B3A}.aru .pun{font:600 clamp(22px,3vw,30px)/1.25 Fredoka,sans-serif;color:#B82418}
+.feature.aru .tags li{border-color:#8CC9B0}.feature.aru .tags .st{background:#123B3A;border-color:#123B3A;color:#fff}
+@media(max-width:640px){.aru{flex-direction:column;align-items:flex-start;gap:16px}.aru img{width:150px;align-self:center}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{min-height:48px;padding:0 22px;border-radius:99px;border:2px solid var(--ink);background:none;color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+@media(max-width:520px){.tabs button{flex:1 1 40%;padding:0 10px}}
+.facts{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
+.facts li{background:var(--paper);border-radius:20px;padding:20px}.facts h4{margin:0;font:600 20px Fredoka,sans-serif}.facts p{color:var(--soft)}
+.gallery.four{grid-template-columns:repeat(4,minmax(0,1fr))}.gallery.four img{border:2px solid #3A2A1E}@media(max-width:700px){.gallery.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gallery.three{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:700px){.gallery.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gallery{display:grid;gap:12px;margin:0 0 20px}.gallery figure{margin:0;min-width:0}.gallery img{width:100%;height:auto;border-radius:16px}
+.gallery figcaption{font-size:14px;font-weight:700;color:var(--soft);margin-top:6px}
+.wide{grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}.tall{grid-template-columns:repeat(2,minmax(0,260px));justify-content:center}
+.nt{background:#FFF8EC;color:#3A2A1E;border:3px solid #3A2A1E;display:flex;align-items:center;gap:28px}.nt p{color:#3A2A1E}.nt img{flex:none;width:140px;height:auto}
+.feature.nt .tags li{border-color:#D9C7A8}.feature.nt .tags .st{background:#3A2A1E;border-color:#3A2A1E;color:#fff}
+@media(max-width:640px){.nt{flex-direction:column;align-items:flex-start}.nt img{align-self:center}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:20px}
+.item{display:flex;gap:20px;background:var(--paper);border-radius:24px;padding:22px;min-width:0}
+.art{flex:none;width:96px;height:96px;border-radius:18px;background:var(--c);display:grid;place-items:center}
+.pix{width:56px;height:56px}
+@media(max-width:520px){.item{flex-direction:column}}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:14px 0 0;font-size:13px;font-weight:700}
+.tags li{border:2px solid #DDE5F0;border-radius:99px;padding:0 10px}
+.tags .st{background:var(--ink);border-color:var(--ink);color:#fff}.feature .tags li{border-color:#4A587C}.feature .tags .st{background:var(--acorn);border-color:var(--acorn);color:var(--ink)}
+.about{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;padding-block:48px 72px;align-items:start}
+@media(max-width:760px){.about{grid-template-columns:1fr;gap:28px}.face{max-width:200px}}
+.face{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid #fff}
+.about p{max-width:60ch}
+.jobs{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.jobs li{display:grid;grid-template-columns:44px 1fr;column-gap:12px;align-items:center;background:var(--paper);border-radius:16px;padding:10px 14px;line-height:1.3}
+.jobs img{grid-row:span 2;border-radius:10px;background:#fff}.jobs span{font-size:14px;color:var(--soft)}
+.edu{font-size:15px;color:var(--soft);margin-top:16px}
+.hello{background:var(--leaf);color:#fff;padding-block:64px calc(48px + env(safe-area-inset-bottom));text-align:center}
+.mail{display:inline-block;margin-top:20px;font:600 clamp(20px,4.6vw,38px) Fredoka,sans-serif;overflow-wrap:anywhere}
+.row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:20px}
+.row>*{min-height:44px;display:inline-flex;align-items:center;padding:0 20px;border-radius:99px;border:2px solid #fff;background:none;color:#fff;text-decoration:none;font-weight:700}
+footer{font-size:14px;margin-top:40px}
 
-  <article data-l="pt" lang="pt-BR">
-    <p class="kicker">Colorful Tower</p>
-    <h1>Política de Privacidade</h1>
-    <p class="date">Última atualização: 20 de dezembro de 2026</p>
-    <div class="card">
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:24px}
+.card{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:var(--paper);text-decoration:none;border:3px solid transparent;min-width:0}
+.card:hover{border-color:var(--ink)}
+.cover{height:260px;display:flex;justify-content:center;gap:12px;overflow:hidden}
+.cw .cover img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.cc2 .cover{background:#322257;padding:20px 12px 0}.cnt .cover{background:#FFE9BF;padding:20px 12px 0}
+.cc2 .cover img,.cnt .cover img{width:30%;height:100%;object-fit:cover;object-position:top;border-radius:14px 14px 0 0}
+.banner{width:100%;height:auto;border-radius:16px}.gallery.store img{border:0;border-radius:14px}
+.gallery.phones img{border:0;border-radius:0;height:auto;aspect-ratio:auto}.cnt .cover img{border-radius:0}
+.cpa .cover{background:#DFF3EA;padding:18px}.cpa .cover img{height:100%;width:auto}
+.cbody{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1;gap:12px}
+.ctop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.ctop h3{margin:0;font-size:28px}
+.st{background:var(--ink);color:#fff;border-radius:99px;padding:2px 12px;font-size:13px;font-weight:700}.cc2 .st{background:#1F6B42}
+.plats{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}.plats li{border:2px solid #CFDCE6;border-radius:99px;padding:0 10px;font-size:13px;font-weight:700}
+.card p{color:var(--soft);margin:0}.card .pun{color:#B82418;font-weight:700}
+.points{margin:0;padding:14px 0 0 20px;border-top:2px solid #E3EDF3;font-size:15px}
+.name{display:flex;align-items:center;gap:12px;min-width:0}
+.ico{flex:none;width:56px;height:56px;border-radius:14px;overflow:hidden;box-shadow:0 0 0 2px #1F2A4422}.ico img{display:block;width:100%;height:100%;object-fit:cover}
+.cpa .ico{background:#DFF3EA}.cpa .ico img{object-fit:cover;object-position:top;transform:scale(1.35);transform-origin:50% 12%}
+.more{margin-top:auto;padding-top:6px;font-weight:700;text-decoration:underline}
+@media(max-width:520px){.cover{height:200px}}
+.project{padding-block:8px 56px}.back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:8px;font-weight:700}
+.feature h1.t{font-size:clamp(34px,5vw,52px);max-width:none}.ct h1.t{font-size:clamp(30px,3.6vw,42px)}.aru h1.t{font-size:clamp(34px,5vw,52px)}
+.facts h2{margin:0;font-size:20px}
+</style>
+<link rel="stylesheet" href="../../assets/polish.css">
+<link rel="stylesheet" href="../../assets/night.css">
+<link rel="stylesheet" href="../../assets/legal.css">
+</head><body>
+<header class="wrap"><a class="brand" href="../../index.html"><svg class="acorn" viewBox="0 0 64 64" aria-hidden="true"><g fill="#F4A63A" shape-rendering="crispEdges"><rect x="28" width="8" height="8"/><rect x="20" y="8" width="24" height="8"/><rect x="12" y="16" width="40" height="8"/></g><path d="M14 28H50C50 46 42 60 32 62C22 60 14 46 14 28Z" fill="#B8703A"/></svg><span>OakCompany</span></a>
+<nav><a href="../../colorful-tower.html"><span data-l="pt">Voltar ao projeto</span><span data-l="en">Back to the project</span><span data-l="es">Volver al proyecto</span></a><div class="pill" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div></nav></header>
+<main class="wrap legal">
+<article data-l="pt" lang="pt-BR">
+<p class="kicker">Colorful Tower</p>
+<h1>Política de Privacidade</h1>
+<p class="date">Última atualização: 20 de dezembro de 2026</p>
+<div class="doc">
       <p class="lead">Esta política vale para o jogo <strong>Colorful Tower</strong> para Android (<code>com.oakcompany.carvalho.colorfultower</code>), desenvolvido e publicado por <strong>Lucas Carvalho</strong>.</p>
       <h2>Não coletamos dados pessoais</h2>
       <p>O jogo não pede cadastro, não usa internet, não tem anúncios, não tem compras dentro do app, não usa análise de uso (analytics) nem SDKs de terceiros e não compartilha informações com ninguém.</p>
@@ -71,15 +134,15 @@ ul { padding-left: 20px; }
       <p>Se esta política mudar (por exemplo, se o jogo passar a ter anúncios), a nova versão será publicada nesta página com a data atualizada.</p>
       <h2>Contato</h2>
       <p>Dúvidas sobre esta política: <a href="mailto:lucas.developer.carvalho@gmail.com">lucas.developer.carvalho@gmail.com</a>.</p>
-    </div>
-    <p class="foot">Veja também os <a href="../termos/?lang=pt">Termos de Uso</a>.</p>
-  </article>
-
-  <article data-l="en" lang="en" class="nojs-sep">
-    <p class="kicker">Colorful Tower</p>
-    <h1>Privacy Policy</h1>
-    <p class="date">Last updated: December 20, 2026</p>
-    <div class="card">
+    
+</div>
+<p class="seealso">Veja também: <a href="../termos/">Termos de Uso</a> &middot; <a href="../../colorful-tower.html">Voltar ao projeto</a></p>
+</article>
+<article data-l="en" lang="en">
+<p class="kicker">Colorful Tower</p>
+<h1>Privacy Policy</h1>
+<p class="date">Last updated: December 20, 2026</p>
+<div class="doc">
       <p class="lead">This policy applies to the Android game <strong>Colorful Tower</strong> (<code>com.oakcompany.carvalho.colorfultower</code>), developed and published by <strong>Lucas Carvalho</strong>.</p>
       <h2>We do not collect personal data</h2>
       <p>The game has no sign-up, does not use the internet, has no ads, no in-app purchases, no analytics and no third-party SDKs, and does not share any information with anyone.</p>
@@ -95,15 +158,15 @@ ul { padding-left: 20px; }
       <p>If this policy changes (for example, if ads are added to the game), the new version will be posted on this page with an updated date.</p>
       <h2>Contact</h2>
       <p>Questions about this policy: <a href="mailto:lucas.developer.carvalho@gmail.com">lucas.developer.carvalho@gmail.com</a>.</p>
-    </div>
-    <p class="foot">See also the <a href="../termos/?lang=en">Terms of Use</a>.</p>
-  </article>
-
-  <article data-l="es" lang="es" class="nojs-sep">
-    <p class="kicker">Colorful Tower</p>
-    <h1>Política de Privacidad</h1>
-    <p class="date">Última actualización: 20 de diciembre de 2026</p>
-    <div class="card">
+    
+</div>
+<p class="seealso">See also: <a href="../termos/">Terms of Use</a> &middot; <a href="../../colorful-tower.html">Back to the project</a></p>
+</article>
+<article data-l="es" lang="es">
+<p class="kicker">Colorful Tower</p>
+<h1>Política de Privacidad</h1>
+<p class="date">Última actualización: 20 de diciembre de 2026</p>
+<div class="doc">
       <p class="lead">Esta política se aplica al juego para Android <strong>Colorful Tower</strong> (<code>com.oakcompany.carvalho.colorfultower</code>), desarrollado y publicado por <strong>Lucas Carvalho</strong>.</p>
       <h2>No recopilamos datos personales</h2>
       <p>El juego no pide registro, no usa internet, no tiene anuncios, no tiene compras dentro de la app, no usa analíticas ni SDKs de terceros y no comparte información con nadie.</p>
@@ -119,39 +182,21 @@ ul { padding-left: 20px; }
       <p>Si esta política cambia (por ejemplo, si el juego incluye anuncios), la nueva versión se publicará en esta página con la fecha actualizada.</p>
       <h2>Contacto</h2>
       <p>Dudas sobre esta política: <a href="mailto:lucas.developer.carvalho@gmail.com">lucas.developer.carvalho@gmail.com</a>.</p>
-    </div>
-    <p class="foot">Consulta también los <a href="../termos/?lang=es">Términos de Uso</a>.</p>
-  </article>
+    
+</div>
+<p class="seealso">Consulte también: <a href="../termos/">Términos de Uso</a> &middot; <a href="../../colorful-tower.html">Volver al proyecto</a></p>
+</article>
 </main>
-<script>
-(function () {
-  // Idioma: ?lang=pt|en|es no link > escolha salva no site > idioma do aparelho > pt
-  var OK = { pt: 1, en: 1, es: 1 };
-  var TITLE = { pt: 'Política de Privacidade', en: 'Privacy Policy', es: 'Política de Privacidad' };
-  var root = document.documentElement;
-  var lang = null;
-  var m = /[?&]lang=(pt|en|es)\b/.exec(location.search);
-  if (m) lang = m[1];
-  if (!lang) { try { var s = localStorage.getItem('lang'); if (OK[s]) lang = s; } catch (e) {} }
-  if (!lang) { var n = (navigator.language || '').slice(0, 2).toLowerCase(); lang = OK[n] ? n : 'pt'; }
-  root.className = 'js';
-  function render() {
-    root.setAttribute('data-lang', lang);
-    root.lang = lang === 'pt' ? 'pt-BR' : lang;
-    document.title = 'Colorful Tower · ' + TITLE[lang];
-    document.querySelectorAll('.lang button').forEach(function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false');
-    });
-  }
-  document.querySelectorAll('.lang button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      lang = b.getAttribute('data-lang');
-      try { localStorage.setItem('lang', lang); } catch (e) {}
-      render();
-    });
-  });
-  render();
-})();
-</script>
-</body>
-</html>
+<footer class="wrap legalfoot">&copy; 2026 OakCompany &middot; Lucas Carvalho</footer>
+<script>(function(){
+var L=["pt", "en", "es"],A=["pt", "en", "es"],root=document.documentElement,l='pt';
+var m=/[?&]lang=(pt|en|es)\b/.exec(location.search);
+if(m){l=m[1]}else{try{var s=+localStorage.getItem('l');if(s===1)l='en';if(s===2)l='es'}catch(e){}}
+if(A.indexOf(l)<0)l='pt';
+function paint(){root.setAttribute('data-lang',l);root.lang={pt:'pt-BR',en:'en',es:'es'}[l];
+var t=document.querySelector('article[data-l="'+l+'"] h1');if(t)document.title='Colorful Tower'+' \u00b7 '+t.textContent;
+document.querySelectorAll('.pill button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)})}
+document.querySelectorAll('.pill button').forEach(function(b){b.onclick=function(){l=b.dataset.lang;paint();
+try{localStorage.setItem('l',{pt:0,en:1,es:2}[l])}catch(e){}}});
+paint()})();</script>
+</body></html>
