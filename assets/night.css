@@ -88,5 +88,7 @@ nav > a:hover { color: var(--acorn); }
 
 /* botões de ação nas páginas de projeto (loja, privacidade, termos) */
 .actions { display: flex; flex-wrap: wrap; gap: 0 12px; }
-.play.alt { background: transparent; color: var(--on-night); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .5); }
-.play.alt:hover { background: rgba(255, 255, 255, .14); color: #fff; }
+.play.alt { background: #fff; color: #1F2A44; box-shadow: 0 8px 18px -10px rgba(0, 0, 0, .6); }
+.play.alt:hover { background: #FFF3DC; color: #1F2A44; }
+.nt .play.alt { background: #3A2A1E; color: #FFF8EC; box-shadow: 0 8px 18px -10px rgba(58, 42, 30, .7); }
+.nt .play.alt:hover { background: #55402F; color: #fff; }
