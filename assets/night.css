@@ -1,0 +1,83 @@
+/* night.css: tema "Noite". Troca o azul-céu pastel por um azul-marinho profundo.
+   Carrega depois de polish.css. Para voltar ao tema claro, basta tirar o link deste arquivo das páginas. */
+
+:root {
+  --night: #0F1730;
+  --on-night: #F1F5FF;
+  --on-night-soft: #B3BFDD;
+  --glass: rgba(15, 23, 48, 0.66);
+  --hairline: rgba(255, 255, 255, 0.12);
+  --shadow-s: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 28px -12px rgba(0, 0, 0, 0.65);
+  --shadow-m: 0 2px 4px rgba(0, 0, 0, 0.35), 0 26px 48px -18px rgba(0, 0, 0, 0.75);
+  --shadow-l: 0 4px 8px rgba(0, 0, 0, 0.4), 0 38px 64px -24px rgba(0, 0, 0, 0.85);
+}
+
+html { color-scheme: dark; }
+
+body {
+  background-color: var(--night);
+  background-image:
+    radial-gradient(1100px 560px at 88% -120px, rgba(244, 166, 58, 0.2), transparent 62%),
+    radial-gradient(900px 600px at -8% 120px, rgba(47, 138, 88, 0.22), transparent 62%),
+    radial-gradient(1200px 700px at 50% -260px, rgba(78, 102, 196, 0.3), transparent 70%);
+  color: var(--on-night);
+}
+
+/* texto que fica direto sobre o fundo */
+.lead, .edu, .gallery figcaption { color: var(--on-night-soft); }
+.back { color: var(--on-night); }
+
+/* cabeçalho */
+header.wrap { box-shadow: 0 14px 34px -24px rgba(0, 0, 0, 0.8); }
+nav > a::after { background: var(--acorn); }
+nav > a:hover { color: var(--acorn); }
+.pill {
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+.pill button { color: var(--on-night); }
+.pill button[aria-pressed="true"] {
+  background: linear-gradient(180deg, #FFC066, #F4A63A);
+  color: #1F2A44;
+  box-shadow: 0 6px 14px -6px rgba(244, 166, 58, 0.8);
+}
+:focus-visible { outline-color: #FFC066; }
+
+/* superfícies claras continuam claras, com texto escuro */
+.card, .facts li, .jobs li { color: var(--ink); }
+.card { border-color: rgba(255, 255, 255, 0.1); }
+.card:hover { border-color: rgba(244, 166, 58, 0.6); box-shadow: var(--shadow-l), 0 0 0 1px rgba(244, 166, 58, 0.45); }
+.facts li, .jobs li { border-color: rgba(255, 255, 255, 0.1); }
+.face { border-color: #F1F5FF; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2), var(--shadow-m); }
+
+/* blocos escuros dos projetos precisam de borda para não sumir no fundo */
+.feature { border: 1px solid rgba(255, 255, 255, 0.14); }
+.feature.aru { border: 3px solid #123B3A; }
+.feature.nt { border: 3px solid #3A2A1E; }
+
+/* manchas do topo mais vivas sobre o escuro */
+.hero::before { background: radial-gradient(circle, rgba(244, 166, 58, 0.55), rgba(244, 166, 58, 0) 68%); }
+.hero::after { background: radial-gradient(circle, rgba(229, 96, 110, 0.3), rgba(229, 96, 110, 0) 68%); }
+
+/* faixa de contato: azul claro, para destacar do fundo escuro sem competir com o âmbar da marca */
+.hello {
+  background:
+    radial-gradient(720px 300px at 85% -10%, rgba(255, 255, 255, 0.55), transparent 62%),
+    linear-gradient(160deg, #D6E6FF, #A9C8F5 60%, #8CB3EE);
+  color: #14204A;
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 -30px 70px -30px rgba(120, 160, 240, 0.5);
+}
+.hello h2, .hello p, .hello footer { color: #14204A; }
+.hello .mail { color: #14204A; text-decoration-color: rgba(20, 32, 74, 0.45); }
+.row > * {
+  background: rgba(20, 32, 74, 0.06);
+  border-color: rgba(20, 32, 74, 0.5);
+  color: #14204A;
+}
+.row > *:first-child { background: #14204A; border-color: #14204A; color: #fff; }
+.row > *:hover { background: #14204A; border-color: #14204A; color: #fff; }
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  header.wrap, body::before { background: rgba(15, 23, 48, 0.97); }
+}

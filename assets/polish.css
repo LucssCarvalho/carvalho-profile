@@ -1,0 +1,202 @@
+/* polish.css: acabamento visual compartilhado pelas cinco páginas.
+   Carrega depois do CSS de cada página e só muda aparência: vidro com blur no que flutua,
+   sombras em camadas para profundidade, movimento curto. Paleta e fontes continuam as mesmas. */
+
+:root {
+  --glass: rgba(240, 249, 254, 0.72);
+  --hairline: rgba(31, 42, 68, 0.09);
+  --shadow-s: 0 1px 2px rgba(31, 42, 68, 0.06), 0 8px 24px -12px rgba(31, 42, 68, 0.28);
+  --shadow-m: 0 2px 4px rgba(31, 42, 68, 0.06), 0 22px 44px -18px rgba(31, 42, 68, 0.38);
+  --shadow-l: 0 4px 8px rgba(31, 42, 68, 0.08), 0 34px 60px -24px rgba(31, 42, 68, 0.5);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+html { scroll-padding-top: calc(92px + env(safe-area-inset-top, 0px)); }
+
+body {
+  background-image:
+    radial-gradient(1000px 520px at 90% -90px, rgba(244, 166, 58, 0.22), transparent 62%),
+    radial-gradient(900px 560px at -6% 140px, rgba(47, 138, 88, 0.15), transparent 60%),
+    linear-gradient(180deg, #EEF8FD 0, rgba(230, 244, 251, 0) 640px);
+  background-repeat: no-repeat;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2 { letter-spacing: -0.015em; }
+
+/* ---------- cabeçalho de vidro ---------- */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 60;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+header.wrap {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 50;
+  max-width: none;
+  margin: 0;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: max(20px, env(safe-area-inset-left, 0px), calc((100% - 1080px) / 2));
+  padding-right: max(20px, env(safe-area-inset-right, 0px), calc((100% - 1080px) / 2));
+  background: var(--glass);
+  -webkit-backdrop-filter: saturate(1.6) blur(18px);
+  backdrop-filter: saturate(1.6) blur(18px);
+  border-bottom: 1px solid var(--hairline);
+  box-shadow: 0 12px 30px -24px rgba(31, 42, 68, 0.5);
+}
+.pill {
+  background: rgba(255, 255, 255, 0.6);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 0 1px var(--hairline);
+}
+.pill button[aria-pressed="true"] {
+  background: linear-gradient(180deg, #2A3860, #1F2A44);
+  box-shadow: 0 4px 10px -4px rgba(31, 42, 68, 0.6);
+}
+nav > a { position: relative; }
+nav > a::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 8px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--leaf);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+/* ---------- topo com manchas de cor desfocadas ---------- */
+.hero { position: relative; isolation: isolate; }
+.hero::before, .hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(46px);
+}
+.hero::before {
+  width: 380px; height: 380px;
+  right: -40px; top: -70px;
+  background: radial-gradient(circle, rgba(244, 166, 58, 0.5), rgba(244, 166, 58, 0) 68%);
+}
+.hero::after {
+  width: 300px; height: 300px;
+  right: 240px; top: 90px;
+  background: radial-gradient(circle, rgba(229, 96, 110, 0.22), rgba(229, 96, 110, 0) 68%);
+}
+
+/* ---------- cartões de projeto ---------- */
+.card {
+  position: relative;
+  border: 1px solid var(--hairline);
+  box-shadow: var(--shadow-s);
+}
+.card:hover { border-color: rgba(31, 42, 68, 0.16); box-shadow: var(--shadow-l); }
+.cover { position: relative; }
+.cover::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 42%;
+  background: linear-gradient(180deg, rgba(31, 42, 68, 0), rgba(31, 42, 68, 0.2));
+  pointer-events: none;
+}
+.card .st {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  padding: 4px 14px;
+  background: rgba(31, 42, 68, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  -webkit-backdrop-filter: saturate(1.5) blur(12px);
+  backdrop-filter: saturate(1.5) blur(12px);
+}
+.card.cc2 .st { background: rgba(24, 96, 58, 0.62); }
+.card .ico { box-shadow: 0 0 0 1px var(--hairline), 0 6px 14px -6px rgba(31, 42, 68, 0.45); }
+.more::after { content: "→"; display: inline-block; margin-left: 0.4em; }
+
+/* ---------- blocos escuros e imagens dos projetos ---------- */
+.feature {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  box-shadow: var(--shadow-l), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+.feature::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(640px 320px at 92% -10%, rgba(255, 255, 255, 0.12), transparent 62%);
+  pointer-events: none;
+}
+.shots img, .banner, .gallery:not(.phones) img { box-shadow: var(--shadow-s); }
+.facts li, .jobs li {
+  border: 1px solid var(--hairline);
+  box-shadow: var(--shadow-s);
+}
+.face { box-shadow: 0 0 0 1px var(--hairline), var(--shadow-m); }
+.play {
+  background: linear-gradient(180deg, #FFBE5C, #F4A63A);
+  box-shadow: 0 10px 22px -10px rgba(214, 130, 20, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+.tabs button { background: rgba(255, 255, 255, 0.55); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.tabs button[aria-selected="true"] { background: var(--ink); }
+
+/* ---------- faixa de contato ---------- */
+.hello {
+  background:
+    radial-gradient(720px 300px at 14% 0%, rgba(255, 255, 255, 0.12), transparent 62%),
+    linear-gradient(160deg, #2F8A58, #1F6B42);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+.row > * {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.row > *:hover { background: #fff; color: var(--ink); }
+
+/* ---------- sem blur nos navegadores que não suportam ---------- */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  header.wrap, body::before { background: rgba(240, 249, 254, 0.97); }
+  .card .st { background: rgba(31, 42, 68, 0.88); }
+  .card.cc2 .st { background: rgba(24, 96, 58, 0.92); }
+  .row > * { background: rgba(255, 255, 255, 0.2); }
+}
+
+/* ---------- movimento (só para quem aceita) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes focus-in {
+    from { filter: blur(10px); transform: translateY(12px); }
+    to { filter: blur(0); transform: none; }
+  }
+  .hero h1 { animation: focus-in 0.8s var(--ease) both; }
+  .hero .lead { animation: focus-in 0.8s 0.12s var(--ease) both; }
+  .project .back, .project .feature { animation: focus-in 0.7s var(--ease) both; }
+
+  .card, .facts li, .jobs li, .gallery img, .shots img { transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s; }
+  .card:hover { transform: translateY(-6px); }
+  .facts li:hover, .jobs li:hover { transform: translateY(-3px); box-shadow: var(--shadow-m); }
+  .gallery:not(.phones) img:hover, .shots img:hover { transform: translateY(-3px); box-shadow: var(--shadow-m); }
+  .cover img { transition: transform 0.7s var(--ease); }
+  .card:hover .cover img { transform: scale(1.05); }
+  .more::after { transition: transform 0.3s var(--ease); }
+  .card:hover .more::after { transform: translateX(5px); }
+  nav > a::after { transition: transform 0.3s var(--ease); }
+  nav > a:hover::after { transform: scaleX(1); }
+  .play, .row > *, .pill button { transition: transform 0.25s var(--ease), background-color 0.25s, color 0.25s, box-shadow 0.25s; }
+  .play:hover { transform: translateY(-2px); box-shadow: 0 16px 26px -12px rgba(214, 130, 20, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.55); }
+}
