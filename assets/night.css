@@ -93,3 +93,53 @@ nav > a:hover { color: var(--acorn); }
 .nt .play.alt { color: #6B5645; }
 .nt .play.alt:hover { color: #3A2A1E; }
 .actions > .play:not(.alt) { margin-right: 100%; flex-shrink: 0; white-space: nowrap; }
+
+/* Wolven Ward: clipes em loop e resumo do dev log */
+.motion, .devlog { margin: 36px 0 0; }
+.clips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0 0 20px; }
+@media (max-width: 640px) { .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
+.clips figure { margin: 0; min-width: 0; }
+.clips video { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; background: #0B1226; box-shadow: var(--shadow-s); }
+.clips figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--on-night-soft); }
+.devlog .lead { margin: 0 0 20px; }
+.devlog.facts li { display: flex; flex-direction: column; gap: 8px; padding: 14px 14px 20px; }
+.devlog.facts img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 12px; }
+.devlog.facts .ver { margin-top: 6px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+.devlog.facts h3 { margin: 0; font-size: 20px; }
+.devlog.facts p { margin: 0; }
+.devlog.facts .hard { font-size: 14px; }
+.devlog.facts .hard b { color: var(--ink); }
+.devlog + a.play, section.devlog > a.play { margin-top: 8px; }
+
+/* Wolven Ward: página de projeto */
+.tagline { margin: 6px 0 8px; font-size: 1.25rem; font-weight: 700; }
+.hero-img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; margin-top: 24px; }
+.about-game, .places, .indev { margin: 40px 0 0; }
+.about-game h2, .places h2, .indev h2 { margin: 0 0 12px; }
+.about-game .lead { max-width: 68ch; margin: 0 0 14px; }
+.motion .lead, .places .lead, .indev .lead { margin: 0 0 18px; max-width: 68ch; }
+.clips figcaption h3 { margin: 0 0 4px; font-size: 18px; color: var(--on-night); }
+.clips figcaption p { margin: 0; font-size: 14px; font-weight: 500; color: var(--on-night-soft); }
+.follow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin: 28px 0 0; color: var(--on-night-soft); font-weight: 600; }
+.follow a { color: var(--on-night); text-underline-offset: 3px; }
+.about-game .head, .motion .head, .places .head, .indev .head, .devlog .head { margin-bottom: 8px; }
+section.devlog > a.play { margin-top: 18px; }
+
+/* Colorful Tower: página de projeto */
+.sec { margin: 44px 0 0; }
+.sec h2 { margin: 0 0 12px; }
+.sec .lead { max-width: 64ch; margin: 0 0 14px; }
+.sec > .lead { margin-bottom: 18px; }
+.split { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+.split.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.shotrow { display: flex; gap: 14px; justify-content: center; align-items: flex-start; }
+.shotrow img { display: block; height: auto; border-radius: 22px; box-shadow: var(--shadow-m, 0 18px 40px -18px rgba(0, 0, 0, .6)); }
+.shotrow.one img { width: min(100%, 270px); }
+.shotrow.two img { width: calc(50% - 7px); max-width: 260px; }
+.shotrow.three { margin: 0 0 20px; }
+.shotrow.three img { width: calc(33.333% - 10px); max-width: 260px; }
+@media (max-width: 760px) { .split, .split.flip { grid-template-columns: 1fr; gap: 20px; } .split.flip > .shotrow { order: 2; } }
+.sec > h2 + .facts { margin-top: 16px; }
+.sec > .facts + .lead { margin-top: 18px; }
+.facts.four { grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); }
+.facts.one { grid-template-columns: minmax(0, 560px); margin-bottom: 24px; }
